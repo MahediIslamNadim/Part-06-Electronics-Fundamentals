@@ -2,7 +2,11 @@
 
 **স্তর:** Hardware 1 (ইলেকট্রনিক্সের গোড়া থেকে পাওয়ার সিস্টেম)
 
-## এই Part-এ কী কী থাকবে
+## প্রকাশিত অধ্যায়সমূহ
+
+1. [Lesson 01: Voltage, Current, Resistance ও Power — ইলেকট্রনিক্সের চারটি মূল স্তম্ভ](./01-circuit-theory/lesson-01-voltage-current-resistance-power.md) | [Audio / Read-Aloud Script](./01-circuit-theory/lesson-01-audio-script.txt)
+
+## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-circuit-theory/` — ভোল্টেজ, কারেন্ট, রেজিস্ট্যান্স, ক্যাপাসিটর, ইন্ডাক্টর ও সার্কিট বিশ্লেষণ
 * `02-semiconductors-and-switching/` — ডায়োড, ট্রানজিস্টর, `MOSFET`, `PWM` ও Op-Amp
 * `03-digital-electronics/` — Logic Gates, Flip-Flops, ADC/DAC ও ডিজিটাল আর্কিটেকচার

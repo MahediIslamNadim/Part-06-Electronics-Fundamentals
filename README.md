@@ -1,9 +1,10 @@
 # Part 06: Electronics Fundamentals (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode` এবং `MOSFET` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode`, `MOSFET` এবং `Power Supplies (LDO/Buck/Boost)` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
 - **Lesson 01:** [Voltage, Current, Resistance ও Power — পানির ট্যাংকের সহজ উপমা](01-circuit-theory/lesson-01-voltage-current-resistance-power.md) | [অডিও স্ক্রিপ্ট](01-circuit-theory/lesson-01-audio-script.txt)
 - **Lesson 02:** [Capacitor, Inductor ও Energy Storage](01-circuit-theory/lesson-02-capacitor-inductor-energy-storage.md) | [অডিও স্ক্রিপ্ট](01-circuit-theory/lesson-02-audio-script.txt)
 - **Lesson 03:** [Diode, LED ও MOSFET — ইলেকট্রনিক সুইচ ও বিদ্যুৎ নিয়ন্ত্রণের জাদু](02-semiconductors-and-switching/lesson-03-diode-led-and-mosfet-electronic-switch.md) | [অডিও স্ক্রিপ্ট](02-semiconductors-and-switching/lesson-03-audio-script.txt)
+- **Lesson 04:** [AC থেকে DC, LDO বনাম Buck/Boost Converter — পাওয়ার সাপ্লাইয়ের বিজ্ঞান](03-power-supplies-and-regulation/lesson-04-ac-dc-buck-boost-and-ldo-regulators.md) | [অডিও স্ক্রিপ্ট](03-power-supplies-and-regulation/lesson-04-audio-script.txt)

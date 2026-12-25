@@ -1,8 +1,9 @@
 # Part 06: Electronics Fundamentals (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইলেকট্রনিক্স, সার্কিট থিওরি এবং প্র্যাকটিক্যাল প্রজেক্ট শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode` এবং `MOSFET` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
-- **Lesson 01:** [ভোল্টেজ, কারেন্ট, রেজিস্ট্যান্স ও পাওয়ার — First Principles থেকে প্রজেক্ট](01-circuit-theory/lesson-01-voltage-current-resistance-power.md) | [অডিও স্ক্রিপ্ট](01-circuit-theory/lesson-01-audio-script.txt)
-- **Lesson 02:** [Capacitor, Inductor ও Energy Storage — ইলেকট্রনিক্সের ছোট ব্যাটারি ও ভারী চাকা](01-circuit-theory/lesson-02-capacitor-inductor-energy-storage.md) | [অডিও স্ক্রিপ্ট](01-circuit-theory/lesson-02-audio-script.txt)
+- **Lesson 01:** [Voltage, Current, Resistance ও Power — পানির ট্যাংকের সহজ উপমা](01-circuit-theory/lesson-01-voltage-current-resistance-power.md) | [অডিও স্ক্রিপ্ট](01-circuit-theory/lesson-01-audio-script.txt)
+- **Lesson 02:** [Capacitor, Inductor ও Energy Storage](01-circuit-theory/lesson-02-capacitor-inductor-energy-storage.md) | [অডিও স্ক্রিপ্ট](01-circuit-theory/lesson-02-audio-script.txt)
+- **Lesson 03:** [Diode, LED ও MOSFET — ইলেকট্রনিক সুইচ ও বিদ্যুৎ নিয়ন্ত্রণের জাদু](02-semiconductors-and-switching/lesson-03-diode-led-and-mosfet-electronic-switch.md) | [অডিও স্ক্রিপ্ট](02-semiconductors-and-switching/lesson-03-audio-script.txt)

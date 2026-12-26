@@ -1,6 +1,6 @@
 # Part 06: Electronics Fundamentals (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode`, `MOSFET`, `Power Supplies`, `Multimeter Diagnostics`, `Soldering & ESD`, এবং `Op-Amp, Comparator & RC Filter` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode`, `MOSFET`, `Power Supplies`, `Multimeter Diagnostics`, `Soldering & ESD`, `Op-Amp, Comparator & RC Filter`, এবং `Circuit Protection (Fuse, TVS & BMS)` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -11,3 +11,4 @@
 - **Lesson 05:** [Multimeter, Continuity ও Diode Mode — নষ্ট সার্কিট ও মাদারবোর্ডের ফল্ট ধরা](04-diagnostics-and-multimeter/lesson-05-multimeter-continuity-diode-mode-and-short-finding.md) | [অডিও স্ক্রিপ্ট](04-diagnostics-and-multimeter/lesson-05-audio-script.txt)
 - **Lesson 06:** [Soldering, Flux, ESD Safety ও Breadboard](05-soldering-and-prototyping/lesson-06-soldering-flux-esd-safety-and-breadboard-prototyping.md) | [অডিও স্ক্রিপ্ট](05-soldering-and-prototyping/lesson-06-audio-script.txt)
 - **Lesson 07:** [Op-Amp, Comparator, RC Filter ও Signal Conditioning](06-analog-signals-and-opamps/lesson-07-op-amp-comparator-rc-filter-and-signal-conditioning.md) | [অডিও স্ক্রিপ্ট](06-analog-signals-and-opamps/lesson-07-audio-script.txt)
+- **Lesson 08:** [সার্কিট প্রোটেকশন — Fuse, TVS Diode, Reverse Polarity ও Battery BMS](07-protection-and-battery-management/lesson-08-circuit-protection-fuses-tvs-diodes-and-bms-safety.md) | [অডিও স্ক্রিপ্ট](07-protection-and-battery-management/lesson-08-audio-script.txt)

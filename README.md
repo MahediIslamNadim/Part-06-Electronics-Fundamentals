@@ -1,6 +1,6 @@
 # Part 06: Electronics Fundamentals (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode`, `MOSFET`, `Power Supplies`, `Multimeter Diagnostics`, `Soldering & ESD`, `Op-Amp, Comparator & RC Filter`, `Circuit Protection (Fuse, TVS & BMS)`, `Binary, Logic Gates & Flip-Flops`, `Transformers, Relays, Optocouplers & AC Mains Safety`, এবং `SMD Rework, Hot Air Station & IC-Level Diagnostics` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode`, `MOSFET`, `Power Supplies`, `Multimeter Diagnostics`, `Soldering & ESD`, `Op-Amp, Comparator & RC Filter`, `Circuit Protection (Fuse, TVS & BMS)`, `Binary, Logic Gates & Flip-Flops`, `Transformers, Relays, Optocouplers & AC Mains Safety`, `SMD Rework, Hot Air Station & IC-Level Diagnostics`, এবং `ADC, DAC, PWM & Mixed-Signal Electronics` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -15,3 +15,4 @@
 - **Lesson 09:** [Binary, Logic Gates (AND, OR, NOT, NAND) ও Flip-Flop — সুইচ দিয়ে কীভাবে কম্পিউটার চিন্তা করে?](08-digital-logic-and-transistor-gates/lesson-09-binary-logic-gates-flip-flops-and-how-chips-think.md) | [অডিও স্ক্রিপ্ট](08-digital-logic-and-transistor-gates/lesson-09-audio-script.txt)
 - **Lesson 10:** [Transformer, Relay, Optocoupler ও AC Mains সেফটি — ২৩০V AC-কে নিরাপদে নিয়ন্ত্রণ করার বিজ্ঞান](09-ac-power-transformers-and-smps/lesson-10-transformers-relays-optocouplers-and-ac-mains-safety.md) | [অডিও স্ক্রিপ্ট](09-ac-power-transformers-and-smps/lesson-10-audio-script.txt)
 - **Lesson 11:** [SMD Rework, Hot Air Station, BGA/IC-Level Diagnostics ও Micro-Soldering — মোবাইল ও মাদারবোর্ডের সূক্ষ্ম চিপ রিপেয়ারের বিজ্ঞান](10-smd-rework-and-ic-diagnostics/lesson-11-smd-rework-hot-air-micro-soldering-and-ic-diagnostics.md) | [অডিও স্ক্রিপ্ট](10-smd-rework-and-ic-diagnostics/lesson-11-audio-script.txt)
+- **Lesson 12:** [ADC, DAC, PWM ও Mixed-Signal Electronics — বাস্তব পৃথিবীর অ্যানালগ সিগন্যাল কীভাবে ডিজিটাল চিপে ঢোকে ও বের হয়?](11-adc-dac-pwm-and-mixed-signal-electronics/lesson-12-adc-dac-pwm-and-mixed-signal-electronics.md) | [অডিও স্ক্রিপ্ট](11-adc-dac-pwm-and-mixed-signal-electronics/lesson-12-audio-script.txt)

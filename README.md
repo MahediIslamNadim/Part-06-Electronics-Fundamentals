@@ -1,6 +1,6 @@
 # Part 06: Electronics Fundamentals (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode`, `MOSFET`, `Power Supplies`, `Multimeter Diagnostics`, `Soldering & ESD`, `Op-Amp, Comparator & RC Filter`, `Circuit Protection (Fuse, TVS & BMS)`, এবং `Binary, Logic Gates & Flip-Flops` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Voltage`, `Current`, `Resistance`, `Capacitor`, `Inductor`, `Diode`, `MOSFET`, `Power Supplies`, `Multimeter Diagnostics`, `Soldering & ESD`, `Op-Amp, Comparator & RC Filter`, `Circuit Protection (Fuse, TVS & BMS)`, `Binary, Logic Gates & Flip-Flops`, এবং `Transformers, Relays, Optocouplers & AC Mains Safety` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -13,3 +13,4 @@
 - **Lesson 07:** [Op-Amp, Comparator, RC Filter ও Signal Conditioning](06-analog-signals-and-opamps/lesson-07-op-amp-comparator-rc-filter-and-signal-conditioning.md) | [অডিও স্ক্রিপ্ট](06-analog-signals-and-opamps/lesson-07-audio-script.txt)
 - **Lesson 08:** [সার্কিট প্রোটেকশন — Fuse, TVS Diode, Reverse Polarity ও Battery BMS](07-protection-and-battery-management/lesson-08-circuit-protection-fuses-tvs-diodes-and-bms-safety.md) | [অডিও স্ক্রিপ্ট](07-protection-and-battery-management/lesson-08-audio-script.txt)
 - **Lesson 09:** [Binary, Logic Gates (AND, OR, NOT, NAND) ও Flip-Flop — সুইচ দিয়ে কীভাবে কম্পিউটার চিন্তা করে?](08-digital-logic-and-transistor-gates/lesson-09-binary-logic-gates-flip-flops-and-how-chips-think.md) | [অডিও স্ক্রিপ্ট](08-digital-logic-and-transistor-gates/lesson-09-audio-script.txt)
+- **Lesson 10:** [Transformer, Relay, Optocoupler ও AC Mains সেফটি — ২৩০V AC-কে নিরাপদে নিয়ন্ত্রণ করার বিজ্ঞান](09-ac-power-transformers-and-smps/lesson-10-transformers-relays-optocouplers-and-ac-mains-safety.md) | [অডিও স্ক্রিপ্ট](09-ac-power-transformers-and-smps/lesson-10-audio-script.txt)
